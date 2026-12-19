@@ -1,0 +1,32 @@
+# SQL Server data and backups
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.trn
+
+# Local instance names and environment variables
+MuseumDesk/server.txt
+.env
+.env.*
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep the published example, ignore exports from the desktop app
+MuseumDesk/reports/*
+!MuseumDesk/reports/Ticket_Sales_December_2026.pdf
+
+# Editor and OS files
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.drawio.bkp
+*.drawio.dtmp
